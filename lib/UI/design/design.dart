@@ -56,9 +56,12 @@ class AppTheme {
       selectedIconTheme: IconThemeData(color: AppColors.bg_light, size: 24),
       unselectedItemColor: AppColors.bg_light,
     ),
-    bottomAppBarTheme: BottomAppBarTheme(color: AppColors.primary),
+      bottomAppBarTheme: BottomAppBarThemeData(
+        color: AppColors.primary,
+      ),
 
-    scaffoldBackgroundColor: AppColors.bg_light,
+
+      scaffoldBackgroundColor: AppColors.bg_light,
 
     elevatedButtonTheme: ElevatedButtonThemeData(
       style: ElevatedButton.styleFrom(
@@ -166,9 +169,12 @@ class AppTheme {
       selectedIconTheme: IconThemeData(color: AppColors.bg_light, size: 24),
       unselectedItemColor: AppColors.bg_light,
     ),
-    bottomAppBarTheme: BottomAppBarTheme(color: AppColors.primary),
+      bottomAppBarTheme: BottomAppBarThemeData(
+        color: AppColors.primary,
+      ),
 
-    scaffoldBackgroundColor: AppColors.bg_dark,
+
+      scaffoldBackgroundColor: AppColors.bg_dark,
 
     elevatedButtonTheme: ElevatedButtonThemeData(
       style: ElevatedButton.styleFrom(
